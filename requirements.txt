@@ -1,0 +1,15 @@
+# Project requirements for use on a new laptop
+
+Node.js >= 18
+npm >= 9
+
+Dependencies:
+- express
+- cors
+- sql.js
+
+Setup steps:
+1. Install Node.js and npm.
+2. Open terminal in d:\desktop\webd\sqkl.
+3. Run `npm install`.
+4. Run `npm start`.

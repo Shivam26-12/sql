@@ -1,0 +1,9 @@
+node_modules/
+.database
+*.log
+database.db
+.DS_Store
+npm-debug.log*
+yarn-error.log*
+coverage/
+.env
